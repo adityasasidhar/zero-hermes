@@ -13,7 +13,8 @@
   <a href="#quick-start-on-a-raspberry-pi">Quick start</a> ·
   <a href="#what-it-can-do">Capabilities</a> ·
   <a href="#configuration">Config</a> ·
-  <a href="#security">Security</a>
+  <a href="#security">Security</a> ·
+  <a href="https://adityasasidhar.github.io/blog/zero-hermes-agent-on-a-pi/">Write-up</a>
 </p>
 
 ## Why zero-hermes
@@ -367,4 +368,4 @@ can understand, operate, and afford to leave on a Raspberry Pi.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see [LICENSE](LICENSE). Built by [Aditya Sasidhar](https://adityasasidhar.github.io/).
